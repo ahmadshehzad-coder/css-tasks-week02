@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flexbox Froggy - Task 4 Layout & Success</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #daf7e1;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      color: #317f43;
+      margin-bottom: 10px;
+    }
+
+    .pond {
+      background: #73c7a9;
+      border-radius: 15px;
+      width: 400px;
+      height: 100px;
+      display: flex;
+      justify-content: space-around; /* Task 4 requirement */
+      align-items: center;
+      box-shadow: inset 0 0 15px rgba(0,0,0,0.2);
+      margin-bottom: 40px;
+      padding: 0 15px;
+    }
+
+    .frog {
+      width: 60px;
+      height: 60px;
+      background: #1e7a1e;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      position: relative;
+      box-shadow: inset 0 4px 5px rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: white;
+      font-size: 24px;
+      user-select: none;
+    }
+
+    /* Frog eyes */
+    .frog::before, .frog::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      width: 12px;
+      height: 12px;
+      background: white;
+      border-radius: 50%;
+      border: 2px solid #004d00;
+    }
+
+    .frog::before {
+      left: 12px;
+    }
+    .frog::after {
+      right: 12px;
+    }
+
+    /* Success Section */
+    .success-section {
+      max-width: 600px;
+      width: 100%;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .success-section h2 {
+      color: #317f43;
+      margin-bottom: 15px;
+    }
+
+    .screenshots {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .screenshots img {
+      width: 180px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      border: 2px solid #317f43;
+    }
+
+    @media (max-width: 500px) {
+      .screenshots img {
+        width: 100%;
+        max-width: 300px;
+      }
+      .pond {
+        width: 90vw;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Flexbox Froggy - Task 4 Layout</h1>
+
+  <div class="pond" id="pond">
+    <div class="frog">🐸</div>
+    <div class="frog">🐸</div>
+    <div class="frog">🐸</div>
+    <div class="frog">🐸</div>
+  </div>
+
+  <div class="success-section">
+    <h2>Flexbox Froggy Success Screenshots</h2>
+    <p>All tasks completed successfully!</p>
+    <div class="screenshots">
+      <img src="/IMAGES/1.png" alt="Success 1" />
+      <img src="/IMAGES/2.png" alt="Success 2" />
+      <img src="/IMAGES/3.jpeg" alt="Success 3" />
+      <img src="/IMAGES/4.jpeg" alt="Success 4" />
+      <img src="/IMAGES/5.jpeg" alt="Success 5" />
+      <img src="/IMAGES/6.png" alt="Success 6" />
+    </div>
+  </div>
+
+</body>
+</html>
